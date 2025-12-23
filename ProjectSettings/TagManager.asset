@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - Boss
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Enemy
+  - Water
+  - UI
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 3820770201
+    locked: 0
+  - name: Rocks
+    uniqueID: 2855864397
+    locked: 0
+  - name: Character
+    uniqueID: 1292678437
+    locked: 0
+  - name: Environment
+    uniqueID: 717954385
+    locked: 0
+  - name: Effects
+    uniqueID: 1093689165
+    locked: 0
+  - name: UI
+    uniqueID: 3204371267
+    locked: 0
+  m_RenderingLayers:
+  - Default
